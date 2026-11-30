@@ -16,22 +16,14 @@ for (const section of sections) {
 }
 
 function renderAuthors(authorsStr) {
-  const authors = authorsStr.split(", ");
-  const MAX_VISIBLE = 3;
-
-  const formatName = (name) =>
-    name.startsWith("**") && name.endsWith("**")
-      ? `<strong>${name.slice(2, -2)}</strong>`
-      : name;
-
-  if (authors.length <= MAX_VISIBLE) {
-    return authors.map(formatName).join(", ");
-  }
-
-  const visible = authors.slice(0, MAX_VISIBLE).map(formatName).join(", ");
-  const hidden = authors.slice(MAX_VISIBLE).map(formatName).join(", ");
-
-  return `${visible}<span class="authors-ellipsis">...</span><span class="authors-hidden">, ${hidden} <span class="authors-collapse">[-]</span></span>`;
+  return authorsStr
+    .split(", ")
+    .map((name) =>
+      name.startsWith("**") && name.endsWith("**")
+        ? `<strong>${name.slice(2, -2)}</strong>`
+        : name
+    )
+    .join(", ");
 }
 
 const pubItems = entries
@@ -74,24 +66,8 @@ ${pubItems}
     </main>
 
     <footer>
-      <p>&copy; 2025 Hong-Sheng Lai</p>
+      <p>Last Updated: November 2026</p>
     </footer>
-    <script>
-      document.querySelectorAll(".authors-ellipsis").forEach(function (el) {
-        el.addEventListener("click", function () {
-          var parent = this.closest(".pub-authors");
-          parent.classList.add("expanded");
-          parent.querySelector(".authors-hidden").classList.add("show");
-        });
-      });
-      document.querySelectorAll(".authors-collapse").forEach(function (el) {
-        el.addEventListener("click", function () {
-          var parent = this.closest(".pub-authors");
-          parent.classList.remove("expanded");
-          parent.querySelector(".authors-hidden").classList.remove("show");
-        });
-      });
-    </script>
   </body>
 </html>
 `;

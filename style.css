@@ -341,40 +341,6 @@ h1.page-title {
   margin-bottom: 0.3rem;
 }
 
-.authors-ellipsis {
-  cursor: pointer;
-  color: var(--accent);
-  font-size: 0.85rem;
-  margin-left: 0.1rem;
-}
-
-.authors-ellipsis:hover {
-  text-decoration: underline;
-}
-
-.authors-collapse {
-  cursor: pointer;
-  color: var(--accent);
-  font-size: 0.8rem;
-  margin-left: 0.15rem;
-}
-
-.authors-collapse:hover {
-  text-decoration: underline;
-}
-
-.authors-hidden {
-  display: none;
-}
-
-.authors-hidden.show {
-  display: inline;
-}
-
-.pub-authors.expanded .authors-ellipsis {
-  display: none;
-}
-
 .pub-venue {
   display: block;
   font-size: 0.85rem;
