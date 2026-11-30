@@ -3,7 +3,7 @@
 Edit this file to manage your publications. The build script (build.js) transforms this into publications.html.
 
 Format for each entry:
-- `type`: "conference" or "preprint"
+- `type`: "journal", "conference" or "preprint"
 - `title`: Paper title
 - `authors`: Full author names, comma-separated. Put **bold** around your name.
 - `venue`: VENUE YEAR (all caps for conference/journal name)
@@ -15,12 +15,12 @@ Format for each entry:
 ## Entries
 
 ### 1
-- type: conference
+- type: journal
 - title: ARCADE: Controllable Codon Design from Foundation Models via Activation Engineering
 - authors: Jiayi Li, **Hong-Sheng Lai**, Litian Liang, Shiyi Du, Shijie Tang, Carl Kingsford
-- venue: ISMB - MLCSB 2026
-- link_text: bioRxiv
-- link_url: https://doi.org/10.1101/2025.08.19.668819
+- venue: BIOINFORMATICS 2026 (previously presented at ISMB - MLCSB 2026)
+- link_text: Bioinformatics
+- link_url: https://doi.org/10.1093/bioinformatics/btag847
 
 ### 2
 - type: preprint
@@ -42,6 +42,6 @@ Format for each entry:
 - type: conference
 - title: Evaluating the performance of protein structure prediction in detecting structural changes of pathogenic nonsynonymous single nucleotide variants
 - authors: **Hong-Sheng Lai**, Chien-Yu Chen
-- venue: BIOINFORMATICS 2024
+- venue: INTERNATIONAL CONFERENCE ON BIOINFORMATICS MODELS, METHODS AND ALGORITHMS 2024
 - link_text: bioRxiv
 - link_url: https://doi.org/10.1101/2023.11.25.568523

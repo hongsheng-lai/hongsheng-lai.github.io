@@ -36,9 +36,11 @@ function renderAuthors(authorsStr) {
 
 const pubItems = entries
   .map((e) => {
-    const badgeClass = e.type === "conference" ? "conference" : "preprint";
-    const badgeText =
-      e.type === "conference" ? "Conference Paper" : "Preprint";
+    const badges = {
+      journal: ["journal", "Journal Paper"],
+      conference: ["conference", "Conference Paper"],
+    };
+    const [badgeClass, badgeText] = badges[e.type] || ["preprint", "Preprint"];
     return `        <li class="pub-item">
           <span class="pub-badge ${badgeClass}">${badgeText}</span>
           <span class="pub-title">${e.title}</span>
