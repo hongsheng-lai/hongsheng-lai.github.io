@@ -15,6 +15,11 @@
 \usepackage{hyperref}
 \usepackage{xcolor}
 
+\usepackage{fontawesome5}
+\usepackage{xcolor}
+\definecolor{accent}{HTML}{4A6FA5}
+\newcommand{\cvicon}[1]{\textcolor{accent}{#1}\hspace{2pt}}
+
 % ATS-friendly hyperlink setup
 \hypersetup{
     colorlinks=true,
@@ -82,33 +87,28 @@
 
 %----------NAME----------
 \begin{center}
-  {\LARGE\bfseries Hong-Sheng Lai}\\[2pt]
-  +1(253)261-8683 \,$|$\,
-  \href{https://github.com/hongsheng-lai}{github.com/hongsheng-lai} \,$|$\,
-  \href{mailto:jl900613@gmail.com}{jl900613@gmail.com} \,$|$\,
-  \href{https://www.linkedin.com/in/hongsheng-lai}{www.linkedin.com/in/hongsheng-lai}
+  {\LARGE\bfseries Hong-Sheng Lai}\\[4pt]
+  \cvicon{\faPhone*}(253)261-8683 \,\textcolor{accent}{$\bullet$}\,
+  \cvicon{\faEnvelope}\href{mailto:hlai21@jh.edu}{hlai21@jh.edu} \,\textcolor{accent}{$\bullet$}\,
+  \cvicon{\faGithub}\href{https://github.com/hongsheng-lai}{Github} \,\textcolor{accent}{$\bullet$}\,
+  \cvicon{\faGlobe}\href{https://hongsheng-lai.github.io}{Website} \,\textcolor{accent}{$\bullet$}\,
+  \cvicon{\faLinkedin}\href{https://www.linkedin.com/in/hongsheng-lai}{LinkedIn}\\[2pt]
+  \textit{Robustness and distribution shift in sequence-to-function and genomic language models.}
 \end{center}
+\vspace{-12pt}
 
 %----------EDUCATION----------
 \section{Education}
 
 \entry
   {Johns Hopkins University}{Baltimore, MD}
-  {PhD in Computer Science \textit{(advised by Dr.\ Steven Salzberg \& Dr.\ Mihaela Pertea)}}{Aug 2026 -- Present}
+  {PhD in Computer Science \textit{(advised by Dr.\ Steven Salzberg \& Dr.\ Mihaela Pertea)}}{Aug 2026 -- Jul 2030}
 \entry
   {Carnegie Mellon University}{Pittsburgh, PA}
   {MS in Computational Biology \textit{(advised by Dr.\ Carl Kingsford)}}{Aug 2024 -- Dec 2025}
 \entry
   {National Taiwan University}{Taipei, Taiwan}
   {BS in Biomechatronics Engineering, Minor in Economics \textit{(advised by Dr.\ Chien-Yu Chen)}}{Sep 2019 -- Jun 2023}
-
-%----------SKILLS----------
-\section{Skills}
-\begin{itemize}
-  \item \textbf{Programming Languages:} Python, C++, Java, SQL, R, LaTeX
-  \item \textbf{MLOps \& Framework:} PyTorch, JAX, Grafana, Wandb
-  \item \textbf{Developer Tools:} Git, Linux, Docker, Slurm, Kubernetes, CI/CD, MySQL, MongoDB, Apache Airflow
-\end{itemize}
 
 %----------EXPERIENCE----------
 \section{Work Experience}
@@ -117,45 +117,62 @@
   {Genentech}{South San Francisco, CA}
   {Computational Biology Intern}{Jan 2026 -- Jul 2026}
 \begin{itemize}
-  \item Implemented a local \textbf{agentic AI} assistant using \textbf{LangGraph (ReAct)}, \textbf{LangChain}, and \textbf{Ollama} to let scientists configure sequencing analysis pipelines via natural language, featuring structured tool use with \textbf{Pydantic} schemas, real-time GUI control via a socket bridge, and on-premises inference for data privacy.
-  \item Designed \textbf{Claude Code} skills for automating scientific document generation across 10 life-science domains, using structured prompt pipelines with multi-step citation verification (Crossref API), template-driven output, and built-in compliance checks.
-  \item Developed \textbf{NGS} quality control pipelines for \textbf{cell therapy} materials in \textbf{long-read sequencing}, automating consensus generation, variant interpretation, and impurity inference, with results rendered in HTML/PDF templates.
+  \item Implemented an on-device \textbf{agentic AI} GUI using \textbf{LangGraph (ReAct)}, \textbf{LangChain}, and \textbf{Ollama} to configure sequencing analysis pipelines via natural language, featuring structured tool use with \textbf{Pydantic} schemas, real-time GUI control through a socket bridge, and running \textbf{cross-platform} on macOS, Linux, and Windows.
+  \item Designed a \textbf{harness} for automating \textbf{scientific document generation} across 10 life-science domains, using structured prompt pipelines with multi-step citation verification (Crossref API), template-driven output.
+  \item Developed NGS quality control pipelines for nucleic acid materials in cell therapy using \textbf{long-read sequencing} (PacBio and Nanopore), automating consensus generation, variant interpretation, and impurity inference, with automated HTML/PDF reporting.
 \end{itemize}
 
-\vspace{2pt}
+\vspace{0pt}
 \entry
   {Taiwan AI Labs}{Taipei, Taiwan}
   {Machine Learning Engineer Intern}{Jul 2023 -- Jan 2024}
 \begin{itemize}
-  \item Enabled sequence-function similarity search in \textbf{Qdrant vector database} with \textbf{contrastive learning} and \textbf{genomic language models}.
+  \item Enabled genomic sequence-function \textbf{similarity search} in Qdrant \textbf{vector database} with \textbf{contrastive learning} and \textbf{genomic language models}.
   \item Accelerated sparse matrix regression models with \textbf{JAX} for \textbf{federated analysis}.
-  \item Established an end-to-end clinical annotation pipeline for \textbf{pharmacogenomics}-based drug usage recommendations.
+  \item Established an end-to-end \textbf{clinical annotation} pipeline for pharmacogenomics-based drug recommendations.
 \end{itemize}
 
-\vspace{2pt}
+\vspace{0pt}
 \entry
   {Missmi Intelligence}{Taipei, Taiwan}
   {Software Engineer}{Jun 2021 -- Jun 2023}
 \begin{itemize}
-  \item Built and launched an NGS gene reporting product, collaborating with medical experts on action plan suggestions; over 400 units sold.
+  \item Built and launched an sequencing gene reporting product, collaborating with medical experts on action plan suggestions; over 500 units sold.
   \item Automated PDF report generation by integrating secondary analysis results into HTML templates, orchestrated with \textbf{Apache Airflow}.
 \end{itemize}
 
-\section{Projects}
+
+\section{Selected Research Projects}
 
 \paperentry
   {ARCADE: Controllable Codon Design from Foundation Models via Activation Engineering}
   {\textit{Bioinformatics}, 2026 (presented at \textit{ISMB -- MLCSB} 2026). \href{https://doi.org/10.1093/bioinformatics/btag847}{[Paper]}}
 \begin{itemize}
-  \item Engineered a controllable codon design model by applying \textbf{activation engineering} techniques to both \textbf{decoder-only} and \textbf{encoder-decoder language models} to achieve \textbf{multi-objective optimization}.
+  \item Developed a controllable mRNA codon design model by applying \textbf{activation engineering} techniques to both \textbf{decoder-only} and \textbf{encoder-decoder language models} to achieve \textbf{multi-objective optimization}.
 \end{itemize}
 
-\vspace{2pt}
+
+\vspace{0pt}
+\paperentry
+  {Rapid RNA Secondary Structure Refolding under Single Nucleotide Polymorphisms}{{RECOMB} 2027 - In Submission}
+\begin{itemize}
+  \item Accelerated dynamic programming with a caching heuristic, achieving a 36× speedup with 92\% accuracy.
+\end{itemize}
+
+\vspace{0pt}
 \paperentry
   {Alignment-Based Copy Number Estimation and Allele Typing in Complex Genes}
   {\textit{In submission}. \href{https://www.biorxiv.org/content/10.1101/2025.09.13.675996v1}{[TypeAssembly]} \href{https://www.biorxiv.org/content/10.1101/2025.10.13.681303v2}{[deCYPher]}}
 \begin{itemize}
   \item Developed \textbf{local alignment} algorithms for \textbf{copy number estimation} and \textbf{star-allele typing} in structurally complex gene regions (pharmacogenes, KIR, HLA) from haplotype-resolved \textbf{long-read assemblies}.
+\end{itemize}
+
+%----------SKILLS----------
+\section{Skills}
+\begin{itemize}
+  \item \textbf{Programming Languages:} Python, C++, Java, SQL, R, LaTeX
+  \item \textbf{MLOps \& Framework:} CUDA, PyTorch, JAX, Grafana, Wandb
+  \item \textbf{Developer Tools:} Git, Linux, Docker, Slurm, Kubernetes, CI/CD, MySQL, MongoDB, Apache Airflow
 \end{itemize}
 
 \end{document}

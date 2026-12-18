@@ -66,7 +66,7 @@ ${pubItems}
     </main>
 
     <footer>
-      <p>Last Updated: November 2026</p>
+      <p>Last Updated: December 2026</p>
     </footer>
   </body>
 </html>

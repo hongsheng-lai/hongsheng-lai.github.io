@@ -16,7 +16,7 @@ Previously, I worked at Genentech as a Computational Biology Intern, Taiwan AI L
 
 ## Social Links
 - email: jl900613@gmail.com
-- scholar: https://scholar.google.com/citations?user=WDMqU0EAAAAJ
+- scholar: https://scholar.google.com/citations?user=7VxXNVQAAAAJ&hl=en
 - github: https://github.com/hongsheng-lai
 - linkedin: https://www.linkedin.com/in/hongsheng-lai
 
